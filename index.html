@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mots Croisés — Pays & Capitales</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>🌍 Mots Croisés</h1>
+    <p class="subtitle">Pays & Capitales du monde</p>
+  </header>
+
+  <main>
+
+    <!-- Score et progression -->
+    <section class="score-panel">
+      <div class="score-info">
+        <span>Mots trouvés : <strong id="found-count">0</strong> / <strong id="total-count">0</strong></span>
+        <span id="percentage">0%</span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+    </section>
+
+    <div class="game-wrapper">
+
+      <!-- Grille de mots croisés -->
+      <div class="grid-container">
+        <div id="crossword-grid"></div>
+      </div>
+
+      <!-- Panneau des indices -->
+      <aside class="clues-panel">
+
+        <div class="clues-section">
+          <h2>➡ Horizontal</h2>
+          <ul id="clues-horizontal"></ul>
+        </div>
+
+        <div class="clues-section">
+          <h2>⬇ Vertical</h2>
+          <ul id="clues-vertical"></ul>
+        </div>
+
+      </aside>
+    </div>
+
+    <!-- Boutons -->
+    <div class="controls">
+      <button id="btn-verify">✔ Vérifier tout</button>
+      <button id="btn-reset">🔄 Recommencer</button>
+      <button id="btn-reveal">💡 Révéler</button>
+    </div>
+
+    <!-- Message résultat -->
+    <div id="result-message" class="result-message hidden"></div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
